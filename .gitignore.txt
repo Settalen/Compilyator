@@ -1,0 +1,23 @@
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+
+# Результаты сборки
+Debug/
+Release/
+x64/
+x86/
+
+# Сгенерированные файлы лабораторной
+postfix.txt
+semantic_errors.txt
+syntax_tree.txt
+
+# Временные файлы
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log

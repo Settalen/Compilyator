@@ -1,0 +1,7 @@
+double main FUNCTION_BEGIN
+int a DECLARE
+int b DECLARE
+double c DECLARE
+double d DECLARE
+a 10 2 3 * - = b a 2 3 * - = c 5.5 2.5 + = d c 2.0 / = d return
+FUNCTION_END

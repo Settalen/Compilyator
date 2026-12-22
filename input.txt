@@ -1,0 +1,12 @@
+double main()
+{
+    int a, b;
+    double c, d;
+
+    a = 10 - 2 * 3;
+    b = a - (2 * 3);
+    c = 5.5 + 2.5;
+    d = c / 2.0;
+
+    return d;
+}

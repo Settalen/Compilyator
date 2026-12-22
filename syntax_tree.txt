@@ -1,0 +1,98 @@
+Function
+    Begin
+        Type: double
+        FunctionName: main
+        (
+        )
+        {
+    Descriptions
+        Descr
+            Type: int
+            VarList
+                Id: a
+                ,
+                VarList
+                    Id: b
+            ;
+        Descriptions
+            Descr
+                Type: double
+                VarList
+                    Id: c
+                    ,
+                    VarList
+                        Id: d
+                ;
+    Operators
+        Op
+            Id: a
+            =
+            Expr
+                Term
+                    SimpleExpr
+                        Const: 10
+                -
+                Expr
+                    Term
+                        SimpleExpr
+                            Const: 2
+                        *
+                        Term
+                            SimpleExpr
+                                Const: 3
+            ;
+        Operators
+            Op
+                Id: b
+                =
+                Expr
+                    Term
+                        SimpleExpr
+                            Id: a
+                    -
+                    Expr
+                        Term
+                            SimpleExpr
+                                (
+                                Expr
+                                    Term
+                                        SimpleExpr
+                                            Const: 2
+                                        *
+                                        Term
+                                            SimpleExpr
+                                                Const: 3
+                                )
+                ;
+            Operators
+                Op
+                    Id: c
+                    =
+                    Expr
+                        Term
+                            SimpleExpr
+                                Const: 5.5
+                        +
+                        Expr
+                            Term
+                                SimpleExpr
+                                    Const: 2.5
+                    ;
+                Operators
+                    Op
+                        Id: d
+                        =
+                        Expr
+                            Term
+                                SimpleExpr
+                                    Id: c
+                                /
+                                Term
+                                    SimpleExpr
+                                        Const: 2.0
+                        ;
+    End
+        return
+        Id: d
+        ;
+        }
