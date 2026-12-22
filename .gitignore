@@ -4,13 +4,13 @@
 *.vcxproj.user
 *.suo
 
-# Результаты сборки
-Debug/
-Release/
-x64/
-x86/
+# Папки сборки
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
 
-# Сгенерированные файлы лабораторной
+# Результаты работы программы
 postfix.txt
 semantic_errors.txt
 syntax_tree.txt
